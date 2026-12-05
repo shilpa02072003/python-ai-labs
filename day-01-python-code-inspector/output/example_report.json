@@ -1,0 +1,23 @@
+{
+  "file": "sample\\example.py",
+  "status": "success",
+  "line_count": 22,
+  "imports": [
+    "os",
+    "pathlib"
+  ],
+  "functions": [
+    "greet",
+    "calculate_sum"
+  ],
+  "classes": [
+    {
+      "name": "DataProcessor",
+      "methods": [
+        "__init__",
+        "process"
+      ]
+    }
+  ],
+  "syntax_error": null
+}
