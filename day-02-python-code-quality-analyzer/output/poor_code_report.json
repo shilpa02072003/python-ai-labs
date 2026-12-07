@@ -1,0 +1,62 @@
+{
+  "filename": "sample\\poor_code.py",
+  "total_issues": 8,
+  "issues": [
+    {
+      "rule_id": "Q001",
+      "severity": "warning",
+      "line": 3,
+      "message": "Unused import 'json'.",
+      "suggestion": "Remove unused import 'json' or use 'json'."
+    },
+    {
+      "rule_id": "Q001",
+      "severity": "warning",
+      "line": 4,
+      "message": "Unused import 'operating_system'.",
+      "suggestion": "Remove unused import 'os' or use 'operating_system'."
+    },
+    {
+      "rule_id": "Q003",
+      "severity": "info",
+      "line": 8,
+      "message": "Function 'undocumented_add' is missing a docstring.",
+      "suggestion": "Add a concise docstring explaining what 'undocumented_add' does."
+    },
+    {
+      "rule_id": "Q002",
+      "severity": "warning",
+      "line": 12,
+      "message": "Unused parameter 'unused_flag' in function 'unused_param_example'.",
+      "suggestion": "Use 'unused_flag' in 'unused_param_example', prefix it with '_', or remove it from the signature."
+    },
+    {
+      "rule_id": "Q004",
+      "severity": "warning",
+      "line": 17,
+      "message": "Function 'too_many_params' has 4 parameters (max 3).",
+      "suggestion": "Group related parameters of 'too_many_params' into a dataclass, TypedDict, or configuration object."
+    },
+    {
+      "rule_id": "Q005",
+      "severity": "warning",
+      "line": 22,
+      "message": "Function 'overly_long_function' is 23 lines long (max 20).",
+      "suggestion": "Refactor 'overly_long_function' by extracting smaller, single-purpose helper functions."
+    },
+    {
+      "rule_id": "Q006",
+      "severity": "error",
+      "line": 52,
+      "message": "Duplicate function name 'duplicate_worker' in the same scope (first defined as function on line 47).",
+      "suggestion": "Rename or merge the duplicate definition of 'duplicate_worker'."
+    },
+    {
+      "rule_id": "Q006",
+      "severity": "error",
+      "line": 65,
+      "message": "Duplicate class name 'DuplicateService' in the same scope (first defined as class on line 57).",
+      "suggestion": "Rename or merge the duplicate definition of 'DuplicateService'."
+    }
+  ]
+}
