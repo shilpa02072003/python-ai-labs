@@ -1,0 +1,34 @@
+{
+  "service": "user-directory-api",
+  "version": "2.1.0",
+  "active": true,
+  "page": 1,
+  "latency_budget_ms": 250.5,
+  "meta": {
+    "request_id": "req-98412",
+    "region": "us-east-1",
+    "deprecated": null
+  },
+  "users": [
+    {
+      "id": 101,
+      "username": "ada_lovelace",
+      "verified": true,
+      "profile": {
+        "display_name": "Ada Lovelace",
+        "email": "ada@example.com"
+      },
+      "roles": ["admin", "architect"]
+    },
+    {
+      "id": 102,
+      "username": "alan_turing",
+      "verified": false,
+      "profile": {
+        "display_name": "Alan Turing",
+        "email": "alan@example.com"
+      },
+      "roles": ["analyst"]
+    }
+  ]
+}

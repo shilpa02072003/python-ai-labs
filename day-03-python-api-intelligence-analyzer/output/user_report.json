@@ -1,0 +1,225 @@
+{
+  "analyzed_at_utc": "2026-12-08T14:45:28.279698+00:00",
+  "requested_url": "https://jsonplaceholder.typicode.com/users/1",
+  "status": "success",
+  "response_metadata": {
+    "final_url": "https://jsonplaceholder.typicode.com/users/1",
+    "status_code": 200,
+    "reason": "OK",
+    "is_http_error": false,
+    "content_type": "application/json; charset=utf-8",
+    "response_time_ms": 1295.2,
+    "content_length_bytes": 509,
+    "headers": {
+      "Date": "Tue, 08 Dec 2026 14:45:28 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "access-control-allow-credentials": "true",
+      "Cache-Control": "max-age=43200",
+      "etag": "W/\"1fd-+2Y3G3w049iSZtw5t1mzSnunngE\"",
+      "expires": "-1",
+      "pragma": "no-cache",
+      "vary": "Origin, Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-powered-by": "Express",
+      "x-ratelimit-limit": "3600000",
+      "x-ratelimit-remaining": "3599999",
+      "x-ratelimit-reset": "1790812826",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=OcuotiFhVPYFpDt6tpJFGpH29356sI4Iirn0Ce9CvCNxjqpTYgYA68PnQQ4iF7NjhrUh4vzEK%2BMWlzWCCpAaw9nV8EckA8Cl3Uei%2FFYWPGw7bS%2Biw8tpNQh%2F0xBEIivzfeiqNU2gtShB4S1v0sAQ\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Age": "2408",
+      "cf-cache-status": "HIT",
+      "Content-Encoding": "zstd",
+      "Server": "cloudflare",
+      "CF-RAY": "a66c8dd4b8cf1882-MAA",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    }
+  },
+  "analysis": {
+    "detected_format": "json",
+    "is_valid_json": true,
+    "json_error": null,
+    "json_structure": {
+      "root_type": "object",
+      "max_depth": 3,
+      "unique_paths": 18,
+      "field_names": [
+        "address",
+        "bs",
+        "catchPhrase",
+        "city",
+        "company",
+        "email",
+        "geo",
+        "id",
+        "lat",
+        "lng",
+        "name",
+        "phone",
+        "street",
+        "suite",
+        "username",
+        "website",
+        "zipcode"
+      ],
+      "nested_objects": [
+        "address",
+        "address.geo",
+        "company"
+      ],
+      "arrays": [],
+      "type_counts": {
+        "integer": 1,
+        "object": 4,
+        "string": 14
+      },
+      "fields": {
+        "address": {
+          "types": [
+            "object"
+          ],
+          "depth": 1,
+          "occurrences": 1
+        },
+        "address.city": {
+          "types": [
+            "string"
+          ],
+          "depth": 2,
+          "occurrences": 1
+        },
+        "address.geo": {
+          "types": [
+            "object"
+          ],
+          "depth": 2,
+          "occurrences": 1
+        },
+        "address.geo.lat": {
+          "types": [
+            "string"
+          ],
+          "depth": 3,
+          "occurrences": 1
+        },
+        "address.geo.lng": {
+          "types": [
+            "string"
+          ],
+          "depth": 3,
+          "occurrences": 1
+        },
+        "address.street": {
+          "types": [
+            "string"
+          ],
+          "depth": 2,
+          "occurrences": 1
+        },
+        "address.suite": {
+          "types": [
+            "string"
+          ],
+          "depth": 2,
+          "occurrences": 1
+        },
+        "address.zipcode": {
+          "types": [
+            "string"
+          ],
+          "depth": 2,
+          "occurrences": 1
+        },
+        "company": {
+          "types": [
+            "object"
+          ],
+          "depth": 1,
+          "occurrences": 1
+        },
+        "company.bs": {
+          "types": [
+            "string"
+          ],
+          "depth": 2,
+          "occurrences": 1
+        },
+        "company.catchPhrase": {
+          "types": [
+            "string"
+          ],
+          "depth": 2,
+          "occurrences": 1
+        },
+        "company.name": {
+          "types": [
+            "string"
+          ],
+          "depth": 2,
+          "occurrences": 1
+        },
+        "email": {
+          "types": [
+            "string"
+          ],
+          "depth": 1,
+          "occurrences": 1
+        },
+        "id": {
+          "types": [
+            "integer"
+          ],
+          "depth": 1,
+          "occurrences": 1
+        },
+        "name": {
+          "types": [
+            "string"
+          ],
+          "depth": 1,
+          "occurrences": 1
+        },
+        "phone": {
+          "types": [
+            "string"
+          ],
+          "depth": 1,
+          "occurrences": 1
+        },
+        "username": {
+          "types": [
+            "string"
+          ],
+          "depth": 1,
+          "occurrences": 1
+        },
+        "website": {
+          "types": [
+            "string"
+          ],
+          "depth": 1,
+          "occurrences": 1
+        }
+      }
+    },
+    "text_summary": null,
+    "other_summary": null
+  },
+  "expected_field_validation": {
+    "expected": [
+      "id",
+      "name",
+      "address.city"
+    ],
+    "present": [
+      "id",
+      "name",
+      "address.city"
+    ],
+    "missing": [],
+    "all_present": true,
+    "reason": null
+  },
+  "errors": []
+}
