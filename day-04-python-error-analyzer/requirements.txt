@@ -1,0 +1,3 @@
+# Runtime relies solely on the Python standard library.
+# Test dependency:
+pytest>=7.0.0
