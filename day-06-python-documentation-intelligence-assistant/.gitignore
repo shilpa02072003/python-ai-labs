@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Local SQLite database and journal files
+storage/*.db
+storage/*.sqlite
+storage/*.sqlite3
+storage/*.db-wal
+storage/*.db-shm
+storage/*.db-journal
+!storage/.gitkeep
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
